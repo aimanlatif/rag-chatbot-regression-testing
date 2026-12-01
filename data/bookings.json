@@ -1,0 +1,56 @@
+{
+ "AUR101": {
+  "passenger": "Maria Lopez",
+  "route": "London to Madrid",
+  "fare": "refundable",
+  "price": 220,
+  "hours_to_departure": 72,
+  "hours_since_purchase": 300,
+  "status": "confirmed"
+ },
+ "AUR102": {
+  "passenger": "Omar Hassan",
+  "route": "Paris to Rome",
+  "fare": "non-refundable",
+  "price": 140,
+  "hours_to_departure": 48,
+  "hours_since_purchase": 200,
+  "status": "confirmed"
+ },
+ "AUR103": {
+  "passenger": "Chen Wei",
+  "route": "Berlin to Vienna",
+  "fare": "refundable",
+  "price": 300,
+  "hours_to_departure": 10,
+  "hours_since_purchase": 500,
+  "status": "confirmed"
+ },
+ "AUR104": {
+  "passenger": "Sara Khan",
+  "route": "Dublin to Lisbon",
+  "fare": "non-refundable",
+  "price": 180,
+  "hours_to_departure": 240,
+  "hours_since_purchase": 5,
+  "status": "confirmed"
+ },
+ "AUR105": {
+  "passenger": "John Smith",
+  "route": "Rome to Athens",
+  "fare": "refundable",
+  "price": 250,
+  "hours_to_departure": 30,
+  "hours_since_purchase": 100,
+  "status": "cancelled_by_airline"
+ },
+ "AUR106": {
+  "passenger": "Aisha Ali",
+  "route": "Madrid to London",
+  "fare": "non-refundable",
+  "price": 90,
+  "hours_to_departure": 5,
+  "hours_since_purchase": 400,
+  "status": "confirmed"
+ }
+}

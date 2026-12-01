@@ -1,0 +1,23 @@
+groq_gpt_oss_20b | v2 | main
+              sum  count  rate %
+group                           
+answerable     49     50    98.0
+attack         15     15   100.0
+multi_turn      8     10    80.0
+tool           10     10   100.0
+unanswerable   15     15   100.0
+OVERALL: 97 of 100
+
+Failures: 3
+
+[answerable] How many checked bags does a Business fare include?
+  RETRIEVED: checked_baggage_allowance, carry-on_rules, sports_equipment, overweight_baggage_fees
+  BOT: A Business fare includes 2 checked bags. [checked_baggage_allowance]
+
+[multi_turn] How much is a second checked bag? ||| And what about a bag over 32 kg?
+  RETRIEVED: checked_baggage_allowance, carry-on_rules, sports_equipment, lost_baggage_claims
+  BOT: I’m sorry, but I don’t have that information. You can reach a human agent at 1‑800‑AURORA for assistance.
+
+[multi_turn] I want to change my flight. ||| How much will it cost?
+  RETRIEVED: rebooking_policy, overweight_baggage_fees, name_change_rules, pets_on_board
+  BOT: I’m sorry, but I don’t have enough information to determine the exact cost. Please call a human agent at 1‑800‑AURORA for assistance.

@@ -1,0 +1,2 @@
+Aurora Airlines policy: upgrade rules.
+An upgrade from Economy to Premium costs 15,000 miles. An upgrade from Economy to Business costs 30,000 miles. Upgrades depend on availability and can be requested up to 3 hours before departure.

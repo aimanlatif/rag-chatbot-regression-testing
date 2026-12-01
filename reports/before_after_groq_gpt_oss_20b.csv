@@ -1,0 +1,5 @@
+test set,tests,version 1 passed,version 2 passed,version 1 %,version 2 %
+main,100,98,97,98.0,97.0
+hard,40,38,36,95.0,90.0
+holdout,27,23,24,85.0,89.0
+final,25,19,22,76.0,88.0

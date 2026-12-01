@@ -1,0 +1,2 @@
+Aurora Airlines policy: check-in times.
+Airport check-in desks open 3 hours before departure. Bag drop closes 45 minutes before departure. Boarding gates close 20 minutes before departure.

@@ -1,0 +1,2 @@
+Aurora Airlines policy: group bookings.
+A group booking needs 10 or more passengers. Groups receive a 5% discount. A 20% deposit is required. Passenger names are due 14 days before departure.

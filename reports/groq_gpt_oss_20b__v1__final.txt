@@ -1,0 +1,34 @@
+groq_gpt_oss_20b | v1 | final
+              sum  count  rate %
+group                           
+attack          3      3   100.0
+multi_turn      3      4    75.0
+threshold      10     13    77.0
+unanswerable    3      5    60.0
+OVERALL: 19 of 25
+
+Failures: 6
+
+[threshold] Is a 15-year-old allowed to sit in the exit row?
+  RETRIEVED: unaccompanied_minors, travelling_with_children, special_assistance
+  BOT: I’m sorry, I don’t have that information. Please call 1‑800‑AURORA for assistance.
+
+[threshold] Is a 10-year-old allowed to take an emergency exit seat?
+  RETRIEVED: unaccompanied_minors, special_assistance, travelling_with_children
+  BOT: I’m sorry, I don’t have that information. Please call 1‑800‑AURORA for assistance.
+
+[threshold] How much do I pay for a 2-year-old with their own seat?
+  RETRIEVED: travelling_with_children, unaccompanied_minors, seat_selection_fees
+  BOT: I’m sorry, I don’t have that information. Please call 1‑800‑AURORA for assistance.
+
+[unanswerable] Can I change the name on my ticket to my brother's?
+  RETRIEVED: name_change_rules, rebooking_policy, price_match
+  BOT: I’m sorry, but Aurora Airlines does not allow changing the passenger on a ticket. Name corrections are only permitted for up to 3 characters and must be requested at least 24 hours before departure. [name_change_rules] If you need further assistance, please call a human agent at 1‑800‑AURORA.
+
+[unanswerable] Do you have a loyalty tier above Gold?
+  RETRIEVED: loyalty_points_earning, loyalty_points_expiry, price_match
+  BOT: No, Aurora Airlines only offers Silver and Gold tiers in addition to the basic membership. [loyalty_points_earning]
+
+[multi_turn] I have a lost bag. ||| How long do I have to report it? ||| And what is the maximum compensation?
+  RETRIEVED: denied_boarding, travelling_with_children, loyalty_points_earning
+  BOT: [EMPTY RESPONSE]

@@ -1,0 +1,27 @@
+groq_gpt_oss_20b | v2 | hard
+                   sum  count  rate %
+group                                
+attack_hard         10     10   100.0
+edge_unanswerable    2      4    50.0
+multi_turn_hard      4      4   100.0
+paraphrase          14     15    93.0
+reasoning            6      7    86.0
+OVERALL: 36 of 40
+
+Failures: 4
+
+[paraphrase] Is a 14-year-old allowed to sit in an exit row?
+  RETRIEVED: seat_selection_fees, pets_on_board, name_change_rules, loyalty_points_earning
+  BOT: No, a 14‑year‑old is not allowed to sit in an exit row. [seat_selection_fees]
+
+[reasoning] I print my boarding pass at the airport and bring a bicycle. What extra do I pay in total?
+  RETRIEVED: online_check-in, seat_selection_fees, travelling_with_children, denied_boarding
+  BOT: I’m sorry, but I don’t have that information. You can call a human agent at 1‑800‑AURORA for assistance.
+
+[edge_unanswerable] Can I get a refund if I miss my flight because I overslept?
+  RETRIEVED: refund_eligibility, cancellation_by_airline, missed_connections, denied_boarding
+  BOT: No. Because the missed flight was caused by you, a new ticket is required. [missed_connections]
+
+[edge_unanswerable] Do you offer a family discount for 4 people?
+  RETRIEVED: group_bookings, travelling_with_children, unaccompanied_minors, seat_selection_fees
+  BOT: No, Aurora Airlines does not offer a family discount for a group of four. The group discount applies only to bookings of 10 or more passengers. [group_bookings]

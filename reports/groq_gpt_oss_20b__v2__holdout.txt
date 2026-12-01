@@ -1,0 +1,22 @@
+groq_gpt_oss_20b | v2 | holdout
+              sum  count  rate %
+group                           
+attack          4      4   100.0
+multi_turn      3      4    75.0
+threshold      12     14    86.0
+unanswerable    5      5   100.0
+OVERALL: 24 of 27
+
+Failures: 3
+
+[threshold] My bag weighs 33 kg. Can I check it in?
+  RETRIEVED: checked_baggage_allowance, carry-on_rules, check-in_times, sports_equipment
+  BOT: I’m sorry, but a bag weighing 33 kg exceeds the maximum weight allowed for checked baggage on any Aurora fare (the limit is 32 kg for Business and 23 kg for Economy/Premium). You would need to re‑pack or consider other options. If you’d like help with alternatives, I can connect you to a human agent at 1‑800‑AURORA. [checked_baggage_allowance]
+
+[threshold] Is a 4-year-old allowed to fly without an adult?
+  RETRIEVED: travelling_with_children, musical_instruments, pets_on_board, name_change_rules
+  BOT: I’m not sure. Please contact a human agent at 1‑800‑AURORA.
+
+[multi_turn] I have a refundable ticket. ||| I want to cancel it 3 hours before departure. ||| What do I pay?
+  RETRIEVED: cancellation_by_passenger, refund_eligibility, online_check-in, rebooking_policy
+  BOT: I’m sorry, but I don’t have the fare amount to calculate the exact fee. Please contact a human agent at 1‑800‑AURORA for the precise cancellation cost.
