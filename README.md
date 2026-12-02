@@ -1,4 +1,4 @@
-# SupportBench: evaluating a customer-support chatbot
+# Regression Testing a RAG Customer-Support Chatbot
 
 A customer-support chatbot for a fictional airline (Aurora Airlines) and an evaluation suite of 192 tests. The project asks a simple question: after reading the failures of version 1 and fixing them, is version 2 actually better?
 
